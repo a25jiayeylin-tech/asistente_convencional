@@ -88,7 +88,7 @@
    **Ventajas:**
     * La LLM puede leer todo el documento un sola vez (*Ventana de contexto amplia*) puede  cruzar cualquier dato junto con los cambios temporales de **la Sección 13** sin perder detalles por cortar el texto en trozos  
     
-    * **Evita errores de fragmentación (chunking):** Al cargar el catálogo completo en lugar de dividirlo en trozos, el asistente lee de forma continua tablas partidas (como la de carencias) y cruzar tablas de diferentes secciones sin perder contexto ni dar datos incompletos
+   * **Evita errores de fragmentación (chunking):** Al cargar el catálogo completo en lugar de dividirlo en trozos, el asistente lee de forma continua tablas partidas (como la de carencias) y cruzar tablas de diferentes secciones sin perder contexto ni dar datos incompletos
 
 
 **Interfaz:** Línias de comandos
