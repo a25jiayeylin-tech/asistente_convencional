@@ -2,7 +2,7 @@ import os
 from dotenv import load_dotenv
 from litellm import completion
 
-load_dotenv()
+load_dotenv(override=True)
 
 class TipoAsistente:
     def __init__(self, instrucciones: str):
